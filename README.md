@@ -28,4 +28,4 @@
 |Palestra presencial no Vale do Pinhão em Curitiba em 04 de novembro de 2026 |Vale do Pinhão Curitiba|Gerenciamento de configurações sensíveis com Azure Key Vault|https://recrutatech.com.br/ingresso/meetup-devparana-esquenta-devpr-conf|
 |Transmitido ao vivo em 17 de novembro de 2026 |Canal Azure na Prática|Live #127: Arquiteturas de Integrações - desafios e alternativas de implementação - 8a edição|https://www.youtube.com/watch?v=sESejx888ak|
 |Transmitido ao vivo em 08 de dezembro de 2026 |Canal Azure na Prática|Live #128: Arquiteturas de Integrações - desafios e alternativas de implementação - 9a edição|https://www.youtube.com/watch?v=fBRu5xpofCU|
-|Transmitido ao vivo em 22 de dezembro de 2026 |Canal Azure na Prática |Live #130: Arquiteturas de Integrações - desafios e alternativas de implementação - 10a edição|https://www.youtube.com/watch?v=uafPzVFDYvo|
+|A DEFINIR |Canal Azure na Prática |Live #130: Arquiteturas de Integrações - desafios e alternativas de implementação - 10a edição|A DEFINIR|
